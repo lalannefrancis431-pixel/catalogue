@@ -867,13 +867,20 @@
     }
 
     .add-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      border: 1px solid #5a4928;
-      color: var(--gold2);
-      background: #17130a;
-      font-size: 20px
+      width: auto;
+      min-width: 140px;
+      /*padding: 12px 18px;
+      border-radius: 30px;*/
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+
+      padding: 8px 14px;
+      border: 1px solid #8e7135;
+      border-radius: 999px;
+      background: transparent;
+      color: #e8d29b;
+      cursor: pointer;
     }
 
     .add-btn:hover {
@@ -1527,8 +1534,11 @@
       }
 
       .add-btn {
-        width: 34px;
-        height: 34px
+        width: auto;        
+        min-width: 0px;
+        height: 30px;
+        font-size: 9px;
+        padding: 8px
       }
 
       .promo {
@@ -2978,15 +2988,15 @@
       {id: 9, name: "AirPods Max 2 (Blanc)", category: "Casques", images: ["./images/produits/AirPodsMax/Airpod_Max_Blanc.png", "./images/produits/AirPodsMax/Airpod_Max_Blanc_1.png", "./images/produits/AirPodsMax/Airpod_Max_Blanc_2.png", "./images/produits/AirPodsMax/Airpod_Max_Blanc_3.png"], price: 150, old: null, badge: "Nouveau", rating: "4,8", desc: "Immersion et confort longue durée.", longDesc: "• Son haute qualité<br>• Réduction du bruit<br>• Confort optimal<br>• Audio immersif<br>• Design premium<br>• Finition blanc", featured: false},
       {id: 10, name: "Enceinte Bluetooth", category: "Enceintes", images: ["./images/produits/Enceintes/JBL_Pulse_5.png", "./images/produits/Enceintes/JBL_Pulse_5_1.png", "./images/produits/Enceintes/JBL_Pulse_5_2.png"], price: 85, old: null, badge: "Essentiel", rating: "4,7", desc: "Un son puissant et équilibré.", longDesc: "• Son 360°<br>• Effets lumineux<br>• Bluetooth rapide<br>• Ambiance festive<br>• Grande autonomie<br>• Design moderne", featured: false},
       {id: 11, name: "Enceinte Bluetooth", category: "Enceintes", images: ["./images/produits/Enceintes/JBL_Flip_7.png", "./images/produits/Enceintes/JBL_Flip_7_1.png", "./images/produits/Enceintes/JBL_Flip_7_2.png", "./images/produits/Enceintes/JBL_Flip_7_3.png"], price: 69.60, old: null, badge: "Sélection", rating: "4,7", desc: "Un son puissant et équilibré.", longDesc: "• Son puissant<br>• Bluetooth rapide<br>• Étanche<br>• Grande autonomie<br>• Format compact<br>• Facile à transporter", featured: false},
-      {id: 12, name: "Enceinte Xiaomi", category: "Enceintes", images: ["./images/produits/Enceintes/Xiaomi.png"], price: 69.60, old: 80, badge: "Nouveau", rating: "4,7", desc: "Un son puissant et équilibré.", longDesc: "• Son clair<br>• Bluetooth stable<br>• Format compact<br>• Utilisation simple<br>• Bonne autonomie<br>• Bon rapport qualité-prix", featured: false},
+      {id: 12, name: "Enceinte Xiaomi", category: "Enceintes", images: ["./images/produits/Enceintes/Xiaomi.png"], price: 90, old: null, badge: "Nouveau", rating: "4,7", desc: "Un son puissant et équilibré.", longDesc: "• Son clair<br>• Bluetooth stable<br>• Format compact<br>• Utilisation simple<br>• Bonne autonomie<br>• Bon rapport qualité-prix", featured: false},
       {id: 13, name: "Enceinte Marshall", category: "Enceintes", images: ["./images/produits/Enceintes/Marshall.png", "./images/produits/Enceintes/Marshall_1.png", "./images/produits/Enceintes/Marshall_2.png"], price: 120, old: null, badge: "Nouveau", rating: "4,7", desc: "Un son puissant et équilibré.", longDesc: "• Son puissant.<br>• Basses profondes.<br>• Style iconique.<br>• Bluetooth stable.<br>• Design premium.<br>• Grande autonomie.", featured: true},
       {id: 14, name: "Whoop", category: "Montres", images: ["./images/produits/Montres/Whoop.png", "./images/produits/Montres/Whoop_1.png", "./images/produits/Montres/Whoop_2.png"], price: 98, old: null, badge: "Nouveau", rating: "4,8", desc: "Le style, au rythme de votre journée.", longDesc: "• Suivi sportif<br>• Analyse sommeil<br>• Suivi santé<br>• Données précises<br>• Confort quotidien<br>• Performance optimisée", featured: true},
       {id: 15, name: "Ring light", category: "Accessoires", images: ["./images/produits/Accessoires/Ring_light.png", "./images/produits/Accessoires/Ring_light_1.png"], price: 24.90, old: null, badge: "Nouveau", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Éclairage homogène<br>• Luminosité réglable<br>• Photos réussies<br>• Vidéos professionnelles<br>• Installation rapide<br>• Utilisation simple", featured: false},
       {id: 16, name: "Hubaura", category: "Accessoires", images: ["./images/produits/Accessoires/Hubaura.png", "./images/produits/Accessoires/Hubaura_1.png"], price: 29, old: null, badge: "Nouveau", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• LEDs RGB.<br>• Ambiance immersive.<br>• Contrôle mobile.<br>• Couleurs personnalisables.<br>• Installation facile.<br>• Effet cinéma.", featured: true},
       {id: 17, name: "Kit proctection Écran (Anti-espion)", category: "Accessoires", images: ["./images/produits/Accessoires/Anti_espion.png", "./images/produits/Accessoires/Anti_espion_1.png"], price: 15, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Protection optimale.<br>• Effet anti-espion.<br>• Vision privée.<br>• Anti-rayures.<br>• Installation facile.<br>• Écran protégé.", featured: true},
-      {id: 17, name: "Ruban LED", category: "Accessoires", images: ["./images/produits/Accessoires/Ruban_led.png", "./images/produits/Accessoires/Ruban_led_1.png"], price: 15, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Lumières RGB.<br> • Couleurs dynamiques.<br>• Ambiance unique.<br>• Contrôle mobile.<br>• Décoration moderne.<br>• 20 Mètres.", featured: false},
+      {id: 17, name: "Ruban LED", category: "Accessoires", images: ["./images/produits/Accessoires/Ruban_led.png", "./images/produits/Accessoires/Ruban_led_1.png"], price: 25, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Lumières RGB.<br> • Couleurs dynamiques.<br>• Ambiance unique.<br>• Contrôle mobile.<br>• Décoration moderne.<br>• 20 Mètres.", featured: false},
       {id: 18, name: "Support téléphone voiture", category: "Accessoires", images: ["./images/produits/Accessoires/Support_voit.png", "./images/produits/Accessoires/Support_voit_1.png"], price: 24.90, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Maintien sécurisé.<br>• Installation rapide.<br>• Rotation 360°.<br>• Compatible smartphones.<br>• Format compact.<br>• Conduite pratique.", featured: false},
-      {id: 19, name: "Hub", category: "Accessoires", images: ["./images/produits/Accessoires/Hub.png"], price: 50, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Ports multiples.<br>• Connexion USB-C.<br>• Sortie HDMI.<br>• Lecture SD.<br>• Réseau Ethernet.<br>• Utilisation pratique.", featured: false},
+      {id: 19, name: "Hub", category: "Accessoires", images: ["./images/produits/Accessoires/Hub.png"], price: 20, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Ports multiples.<br>• Connexion USB-C.<br>• Sortie HDMI.<br>• Lecture SD.<br>• Réseau Ethernet.<br>• Utilisation pratique.", featured: false},
       {id: 20, name: "Gift box 5 en 1", category: "Accessoires", images: ["./images/produits/Accessoires/Gift_box_5_1.png", "./images/produits/Accessoires/Gift_box_5_1_2.png"], price: 75, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Câble USB‑C haute qualité.<br>• Coque MagSafe premium.<br>• Chargeur PD 20W.<br>• Support magnétique.<br>• Une batterie externe induction.", featured: false},
       {id: 21, name: "Offre box 5 en 1 + Airpod 2", category: "Offres", images: ["./images/produits/Offres/Offre_AirPods_2.png"], price: 120, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Câble USB‑C haute qualité.<br>• Coque MagSafe premium.<br>• Chargeur PD 20W.<br>• Support magnétique.<br>• Une batterie externe induction.<br>• Airpod 2", featured: false},
       {id: 22, name: "Offre box 5 en 1 + Airpod Pro 2", category: "Offres", images: ["./images/produits/Offres/Offre_AirPods_Pro_2.png"], price: 140, old: null, badge: "Essentiel", rating: "4,7", desc: "Les détails qui font la différence.", longDesc: "• Câble USB‑C haute qualité.<br>• Coque MagSafe premium.<br>• Chargeur PD 20W.<br>• Support magnétique.<br>• Une batterie externe induction.<br>• Airpod Pro 2", featured: false},
@@ -3108,7 +3118,7 @@
 
             <button class="add-btn"
               aria-label="Ajouter ${p.name} au panier"
-              onclick="addToCart(${p.id})">+</button>
+              onclick="addToCart(${p.id})">Ajouter au panier</button>
           </div>
         </div>
       </article>
